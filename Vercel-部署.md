@@ -1,4 +1,4 @@
-## 安装 vercel-cli
+## 安装 Vercel-cli
 ```bash
 npm i -g vercel
 ```
