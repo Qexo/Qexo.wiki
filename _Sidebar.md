@@ -1,6 +1,7 @@
+[介绍](https://github.com/am-abudu/Qexo/wiki/%E4%BB%8B%E7%BB%8D)
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [介绍](https://github.com/am-abudu/Qexo/wiki/%E4%BB%8B%E7%BB%8D)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
