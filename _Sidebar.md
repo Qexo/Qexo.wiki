@@ -1,11 +1,9 @@
 # Qexo 文档
 * [介绍](https://github.com/am-abudu/Qexo/wiki/%E4%BB%8B%E7%BB%8D)
-## Getting Started
+## 快速开始
 
-* [介绍](https://github.com/am-abudu/Qexo/wiki/%E4%BB%8B%E7%BB%8D)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Vercel 部署](https://github.com/am-abudu/Qexo/wiki/Vercel-%E9%83%A8%E7%BD%B2)
+* [服务器部署](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 
 ## Migration Guide
 
