@@ -8,8 +8,18 @@ npm i -g vercel
 ![image](https://user-images.githubusercontent.com/51912589/140946317-bafeac24-fe3f-408b-927a-ca9a88168fa8.png)
 
 - 修改Configs
-  将configs.example.py的文件名修改为configs.py，并根据注释修改数据库配置信息
-
+  将configs.example.py的文件名修改为configs.py，并根据注释修改数据库配置信息，例如
+```python
+CONFIGS = {
+    'DOMAINS': ['.vercel.app', '127.0.0.1', '.yoursite.com'],   # 你所允许通信的域名（安全域名）
+    'MONGODB_HOST': 'mongodb+srv://cluster0.xxxx.mongodb.net',  # MongoDB 连接地址
+    'MONGODB_PORT': 27017,  # 如果使用该教程的步骤填写为 27017 即可
+    'MONGODB_USER': 'abudu',  # MongoDB 用户名
+    'MONGODB_DB': 'Cluster0',  # MongoDB 数据库名
+    'MONGODB_PASS': 'JWo0xxxxxxxx',  # MongoDB 密码
+}
+```
+  
 
 - 在目录下执行命令部署
 ```bash
