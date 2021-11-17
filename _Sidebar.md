@@ -1,4 +1,4 @@
-# Qexo
+# Qexo 文档
 * [介绍](https://github.com/am-abudu/Qexo/wiki/%E4%BB%8B%E7%BB%8D)
 ## Getting Started
 
