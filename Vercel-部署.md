@@ -1,5 +1,5 @@
 ## 下载 Release
-在 [Release ](https://github.com/am-abudu/Qexo/releases)下载最新的版本 *Source code (zip)* 并解压
+在 [Release](https://github.com/am-abudu/Qexo/releases) 下载最新的版本 *Source code (zip)* 并解压
 ## 安装 Vercel-cli
 ```bash
 npm i -g vercel
