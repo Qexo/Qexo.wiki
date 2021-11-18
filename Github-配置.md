@@ -1,0 +1,21 @@
+### Github 仓库
+您 Hexo 自动化部署所在的仓库
+```
+username/repo
+```
+### 项目分支
+您 Hexo 自动化部署所在仓库的分支
+```
+master
+```
+### Github 密钥
+于 [Github 设置](https://github.com/settings/tokens) 生成的 Token 
+需要 Repo 下的至少读取和写入权限 *不建议给出所有权限*
+```
+wrq_P8sYPlYA9fjMlOPEYSKA84xxxxxxxxxxxxxx
+```
+### 仓库路径
+您 Hexo 自动化部署所在仓库的路径 若为根目录请留空
+```
+path/
+```
