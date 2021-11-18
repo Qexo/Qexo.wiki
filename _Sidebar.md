@@ -4,5 +4,8 @@
 * [Vercel 部署](https://github.com/am-abudu/Qexo/wiki/Vercel-%E9%83%A8%E7%BD%B2)
 * [服务器部署](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 * [版本更新](https://github.com/am-abudu/Qexo/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0)
+## 配置详解
+* [Github 配置](https://github.com/am-abudu/Qexo/wiki/Github-%E9%85%8D%E7%BD%AE)
+* [图床配置](https://github.com/am-abudu/Qexo/wiki/%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 ## 其他
 * [鸣谢](https://github.com/am-abudu/Qexo/wiki/%E9%B8%A3%E8%B0%A2)
