@@ -6,5 +6,6 @@ Qexo 中的 Webhook 指 /api/webhook 用于自动化操作，目前可用于自�
 出现这个问题表示您的数据库没有正确配置或没有允许所有 IP 白名单访问，可在 MongoDB 控制台进行修改，修改完成后**一定要重新部署**
 ## 安装后出现 5xx 错误
 请检查你的数据库配置，如果确认没有问题请发出 Issue
-## AssertionError("xxx object can't be deleted because its id attribute is set to None.")
+## AssertionError("xxx object ... its id attribute is set to None.")
 请检查你是否曾使用过0.01或0.1版本，这两个版本有严重问题，请重新创建数据库并部署
+## 
