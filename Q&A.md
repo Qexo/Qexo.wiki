@@ -8,4 +8,5 @@ Qexo 中的 Webhook 指 /api/webhook 用于自动化操作，目前可用于自�
 请检查你的数据库配置，如果确认没有问题请发出 Issue
 ## AssertionError("xxx object ... its id attribute is set to None.")
 请检查你是否曾使用过0.01或0.1版本，这两个版本有严重问题，请重新创建数据库并部署
-## 
+## Vercel 用量问题
+Vercel 的无服务器函数用量远高于 腾讯云SCF 等服务，但这依然抵挡不住有心之人的攻击行为，所以要保护好自己后台地址，不过好在 Vercel 不会随意扣费，所以在资源用完之后并不会产生费用，放心使用
