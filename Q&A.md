@@ -11,4 +11,4 @@ Qexo 中的 Webhook 指 /api/webhook 用于自动化操作，目前可用于自�
 ## Vercel 用量问题
 Vercel 的无服务器函数用量远高于 腾讯云SCF 等服务，但这依然抵挡不住有心之人的攻击行为，所以要保护好自己后台地址，不过好在 Vercel 不会随意扣费，所以在资源用完之后并不会产生费用，放心使用，若依然不放心可以考虑部署在自己的服务器上 [#服务器部署#](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 ## 其他问题
-如果还有问题，可以发 Issue 或加入 [HexoPlusPlus聊天群](https://jq.qq.com/?_wv=1027&k=rAcnhzqK) 询问
+如果还有问题，可以发 Issue 或加入 [HexoPlusPlus交流群](https://jq.qq.com/?_wv=1027&k=rAcnhzqK) 询问
