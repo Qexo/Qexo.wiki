@@ -8,8 +8,10 @@ Qexo 中的 Webhook 指 /api/webhook 用于自动化操作，目前可用于自�
 请检查你的数据库配置，如果确认没有问题请发出 Issue
 ## AssertionError("xxx object ... its id attribute is set to None.")
 请检查你是否曾使用过0.01或0.1版本，这两个版本有严重问题，请重新创建数据库并部署
+## 如何创建子目录下的文章
+在文章名一栏填写 dir/filename 例如您希望创建 source/_posts/about/me.md 则需要输入 about/me
 ## Vercel 用量问题
-Vercel 的无服务器函数用量远高于 腾讯云SCF 等服务，但这依然抵挡不住有心之人的攻击行为，所以要保护好自己后台地址，不过好在 Vercel 不会随意扣费，所以在资源用完之后并不会产生费用，放心使用，若依然不放心可以考虑部署在自己的服务器上 [#服务器部署#](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
+Vercel 的无服务器函数用量远高于 腾讯云SCF 等服务，但这依然抵挡不住有心之人的攻击行为，所以要保护好自己后台地址，不过好在 Vercel 不会随意扣费，所以在资源用完之后并不会产生费用，若依然不放心可以考虑部署在自己的服务器上 [#服务器部署#](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 ## 在线更新失败了
 若在线更新失败，可检查 token 是否可用以及当前是否有新的 commit。 Qexo 的在线更新仍是实验性的，若确保没有问题可发 [issue](https://github.com/am-abudu/Qexo/issues) 寻求帮助
 ## 其他问题
