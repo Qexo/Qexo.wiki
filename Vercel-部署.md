@@ -6,7 +6,7 @@
 打开 [项目主页](https://github.com/am-abudu/Qexo) 点击 Fork 将项目复刻到您的账户下
 ## 创建 Vercel 项目
 打开 [Vercel](https://vercel.com) 注册账号并绑定 Github 新建一个项目并绑定 Fork 的仓库
-### 部署
+## 部署
 在项目部署界面添加环境变量 Environment Variables
 | 名称 | 意义 | 示例 |
 | --- | --- | --- |
