@@ -9,7 +9,7 @@ Qexo 每个 Release 都经过 Dev 分支的测试，一般情况下不会出现�
 1. 检查数据库配置
 2. 清除浏览器缓存
 3. 在高级设置中点击“修复”按钮
-4. 若无法登录请使用api: yoursite.com/pub/fix?token=apikey
+4. 若无法登录请使用api: yoursite.com/pub/fix?token={$APIKEY}
 5. 保留数据库配置的环境变量并重新 Fork 仓库部署
 6. 重新部署整个程序
 ## AssertionError("xxx object ... its id attribute is set to None.")
