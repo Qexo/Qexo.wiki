@@ -5,7 +5,7 @@ xxxxxxxxxxxxxxxxxxxxxxxx
 ```
 ### PROJECT_ID
 您 Qexo 部署所在项目的 ID 
-位于Project Settings -> General -> Project ID
+位于 Project Settings -> General -> Project ID
 ```
 prj_xxxxxxx
 ```
