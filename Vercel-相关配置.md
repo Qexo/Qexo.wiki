@@ -1,5 +1,5 @@
 ### VERCEL_TOKEN
-您的 Vercel 账户密钥 位于 [https://vercel.com/account/tokens](https://vercel.com/account/tokens)
+您的 Vercel 账户密钥 在 [此处](https://vercel.com/account/tokens) 生成
 ```
 xxxxxxxxxxxxxxxxxxxxxxxx
 ```
