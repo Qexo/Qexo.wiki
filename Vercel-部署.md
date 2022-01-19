@@ -6,7 +6,7 @@
 点击按钮开始部署 
 [![部署到 Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/am-abudu/Qexo)
 
-在项目部署界面添加环境变量 Environment Variables
+重新进入项目，在项目设置界面添加环境变量 Environment Variables
 | 名称 | 意义 | 示例 |
 | --- | --- | --- |
 | DOMAINS | 你所允许通信的安全域名 注意双引号 | [".vercel.app", "127.0.0.1", ".yoursite.com"] |
@@ -16,4 +16,4 @@
 | MONGODB_DB | MongoDB 数据库名 | Cluster0 |
 | MONGODB_PASS | MongoDB 密码 | JWo0xxxxxxxx |
 
-点击 Deploy 开始部署，若没有 Error 信息即可打开域名进入初始化引导
+在 Deployments 点击 Redeploy 开始部署，若没有 Error 信息即可打开域名进入初始化引导
