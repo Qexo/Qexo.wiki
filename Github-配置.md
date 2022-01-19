@@ -1,5 +1,5 @@
 ### Github 仓库
-您 Hexo 自动化部署所在的仓库
+您 Hexo **自动化部署**所在的仓库 非静态文件仓库
 ```
 username/repo
 ```
