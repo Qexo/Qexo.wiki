@@ -11,5 +11,7 @@
 * [自定义图床配置](https://github.com/am-abudu/Qexo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [S3 图床配置](https://github.com/am-abudu/Qexo/wiki/S3-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [更新配置](https://github.com/am-abudu/Qexo/wiki/%E6%9B%B4%E6%96%B0%E9%85%8D%E7%BD%AE)
+## 开发
+* [API 文档](https://github.com/am-abudu/Qexo/wiki/API-%E6%96%87%E6%A1%A3)
 ## 其他
 * [鸣谢](https://github.com/am-abudu/Qexo/wiki/%E9%B8%A3%E8%B0%A2)
