@@ -1,6 +1,6 @@
 如果部署中遇到问题，可以访问 [HPP校验助手](https://hexoplusplus.cronfly.workers.dev/?step=start) 自检配置
 ### Github 仓库
-您 Hexo **自动化部署**所在的仓库 非静态文件仓库
+您 Hexo **自动化部署**所在的仓库 非静态文件仓库，若确认无误，可检查仓库内是否有已经发布的文章
 ```
 username/repo
 ```
