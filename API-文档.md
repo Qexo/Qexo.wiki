@@ -57,3 +57,18 @@
 自动修复程序
 ### pub/friends/
 获取友链 **无需鉴权**
+### pub/add_friend
+新增友链
+|  name   | url  | image | description | status |
+|  ----  | ----  | ---- | ---- | ---- |
+| 名称  | 链接 | 图片URL | 描述 | 状态(隐藏/显示) |
+### pub/edit_friend
+编辑友链
+|  name   | url  | image | description | time | status |
+|  ----  | ----  | ---- | ---- | ---- | ---- |
+| 名称  | 链接 | 图片URL | 描述 | 该友链的时间戳 | 状态(隐藏/显示) |
+### pub/del_friend
+删除友链
+| time |
+| ---- |
+| 该友链的时间戳 |
