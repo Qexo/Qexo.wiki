@@ -72,3 +72,8 @@
 | time |
 | ---- |
 | 该友链的时间戳 |
+### pub/ask_friend
+申请友链
+|  name   | url  | image | description |
+|  ----  | ----  | ---- | ---- |
+| 名称  | 链接 | 图片URL | 描述 |
