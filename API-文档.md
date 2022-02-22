@@ -11,8 +11,8 @@
 | 文件路径  | 内容 |
 ```json
 {
-    "msg":"OK!",
-    "status":true
+    "msg": "OK!",
+    "status": true
 }
 ```
 ### pub/save_post/
@@ -21,7 +21,10 @@
 |  ----  | ----  |
 | 文章名  | 内容 |
 ```json
-{"msg": "OK!", "status": true}
+{
+	"msg": "OK!",
+	"status": true
+}
 ```
 ### pub/save_draft/
 保存文章草稿
