@@ -10,7 +10,10 @@
 |  ----  | ----  |
 | 文件路径  | 内容 |
 ```json
-{"msg": "OK!", "status": true}
+{
+    "msg":"OK!",
+    "status":true
+}
 ```
 ### pub/save_post/
 修改文章
