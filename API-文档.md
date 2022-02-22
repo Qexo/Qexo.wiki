@@ -22,8 +22,8 @@
 | 文章名  | 内容 |
 ```json
 {
-	"msg": "OK!",
-	"status": true
+    "msg": "OK!",
+    "status": true
 }
 ```
 ### pub/save_draft/
@@ -32,7 +32,10 @@
 |  ----  | ----  |
 | 文章名  | 内容 |
 ```json
-{"msg": "OK!", "status": true}
+{
+    "msg": "OK!",
+    "status": true
+}
 ```
 ### pub/new/
 新建文件
@@ -40,7 +43,10 @@
 |  ----  | ----  |
 | 文件路径  | 内容 |
 ```json
-{"msg": "OK!", "status": true}
+{
+    "msg": "OK!",
+    "status": true
+}
 ```
 ### pub/delete/
 删除文件
@@ -48,7 +54,10 @@
 |  ----  |
 | 文件路径  |
 ```json
-{"msg": "OK!", "status": true}
+{
+    "msg": "OK!",
+    "status": true
+}
 ```
 ### pub/delete_post/
 删除文章
@@ -56,7 +65,10 @@
 |  ----  |
 | 文章名  |
 ```json
-{"msg": "OK!", "status": true}
+{
+    "msg": "OK!",
+    "status": true
+}
 ```
 ### pub/create_webhook/
 创建 Webhook 事件
@@ -64,7 +76,10 @@
 |  ----  |
 | https://xxx/api/webhook/  |
 ```json
-{"msg": "设置成功！", "status": true}
+{
+    "msg": "设置成功！",
+    "status": true
+}
 ```
 ### pub/upload/
 上传图片
@@ -72,7 +87,11 @@
 |  ----  |
 | 图片流  |
 ```json
-{"msg": "上传成功！", "url":"https://www.baidu.com", "status": true}
+{
+    "msg": "上传成功！",
+    "url": "https://www.baidu.com",
+    "status": true
+}
 ```
 ### pub/get_update/
 获取更新
@@ -203,7 +222,11 @@
 |  ----  | ----  | ---- | ---- | ---- |
 | 名称  | 链接 | 图片URL | 描述 | 状态(隐藏/显示) |
 ```json
-{"msg": "添加成功！", "time": "1642516682.7982264", "status": true}
+{
+    "msg": "添加成功！",
+    "time": "1642516682.7982264",
+    "status": true
+}
 ```
 ### pub/edit_friend
 编辑友链
@@ -211,7 +234,10 @@
 |  ----  | ----  | ---- | ---- | ---- | ---- |
 | 名称  | 链接 | 图片URL | 描述 | 该友链的时间戳 | 状态(隐藏/显示) |
 ```json
-{"msg": "修改成功！", "status": true}
+{
+    "msg": "修改成功！",
+    "status": true
+}
 ```
 ### pub/del_friend
 删除友链
@@ -219,7 +245,10 @@
 | ---- |
 | 该友链的时间戳 |
 ```json
-{"msg": "删除成功！", "status": true}
+{
+    "msg": "删除成功！",
+    "status": true
+}
 ```
 ### pub/ask_friend
 申请友链 **无需鉴权但需要在设置中开启**
@@ -227,7 +256,11 @@
 |  ----  | ----  | ---- | ---- |
 | 名称  | 链接 | 图片URL | 描述 |
 ```json
-{"msg": "申请成功！", "time": "1642516682.7982264", "status": true}
+{
+    "msg": "申请成功！",
+    "time": "1642516682.7982264",
+    "status": true
+}
 ```
 ### pub/last
 获取博主最后在线时间 **无需鉴权**
