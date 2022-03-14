@@ -81,18 +81,6 @@
     "status": true
 }
 ```
-### pub/upload/
-上传图片
-|  file   |
-|  ----  |
-| 图片流  |
-```json
-{
-    "msg": "上传成功！",
-    "url": "https://www.baidu.com",
-    "status": true
-}
-```
 ### pub/get_update/
 获取更新
 ```json
