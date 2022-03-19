@@ -273,3 +273,26 @@
     "status": true
 }
 ```
+### pub/get_notifications
+获取消息
+```json
+{
+    "data": [
+        {
+            "label": "title",
+            "content": "text",
+            "timestamp": "1647668134.7664979",
+            "time": "2022-03-19 13:35:34"
+        },        
+        {
+            "label": "title1",
+            "content": "text1",
+            "timestamp": "1647668134.7664979",
+            "time": "2022-03-19 13:35:34"
+        },
+
+    ],
+    "status": true
+}
+
+```
