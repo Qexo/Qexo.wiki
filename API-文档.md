@@ -262,3 +262,14 @@
     "status": true
 }
 ```
+### pub/get_custom
+获取自定义的字段 **无需鉴权**
+|  key  |
+|  ----  |
+| 字段名  |
+```json
+{
+    "data": "xxxx",
+    "status": true
+}
+```
