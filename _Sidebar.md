@@ -13,6 +13,7 @@
 * [S3 图床配置](https://github.com/am-abudu/Qexo/wiki/S3-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [FTP 图床配置](https://github.com/am-abudu/Qexo/wiki/FTP-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [Vercel 更新配置](https://github.com/am-abudu/Qexo/wiki/Vercel-%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
+* [消息配置](https://github.com/am-abudu/Qexo/wiki/%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE)
 ## 开发
 * [API 文档](https://github.com/am-abudu/Qexo/wiki/API-%E6%96%87%E6%A1%A3)
 ## 其他
