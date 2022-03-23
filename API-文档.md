@@ -307,3 +307,11 @@
     "status": true
 }
 ```
+# 错误示例
+错误返回在大多数情况相同
+```json
+{
+    "msg": "Error Message", 
+    "status": false
+}
+```
