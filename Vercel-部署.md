@@ -10,10 +10,10 @@
 | 名称 | 意义 | 示例 |
 | --- | --- | --- |
 | DOMAINS | 你所允许通信的安全域名 注意双引号而且是英文半角 | [".vercel.app", "127.0.0.1", ".yoursite.com"] |
-| MONGODB_HOST | MongoDB 连接地址 | mongodb+srv://cluster0.xxxx.mongodb.net |
-| MONGODB_PORT | MongoDB 通信端口 默认应填写 27017 | 27017 |
-| MONGODB_USER | MongoDB 用户名 | abudu |
+| MONGODB_HOST | MongoDB 数据库连接地址 | mongodb+srv://cluster0.xxxx.mongodb.net |
+| MONGODB_PORT | MongoDB 数据库通信端口 默认应填写 27017 | 27017 |
+| MONGODB_USER | MongoDB 数据库用户名 | abudu |
 | MONGODB_DB | MongoDB 数据库名 | Cluster0 |
-| MONGODB_PASS | MongoDB 密码 | JWo0xxxxxxxx |
+| MONGODB_PASS | MongoDB 数据库密码 | JWo0xxxxxxxx |
 
 在 Deployments 点击 Redeploy 开始部署，若没有 Error 信息即可打开域名进入初始化引导
