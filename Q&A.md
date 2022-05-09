@@ -30,10 +30,11 @@ Qexo 每个 Release 都经过 Dev 分支的测试，一般情况下不会出现�
 | MONGODB_PASS | MongoDB 数据库密码 | JWo0xxxxxxxx |
 ## Github 配置校验错误
 如果配置中遇到问题，可以访问 [HPP校验助手](https://hexoplusplus.cronfly.workers.dev/?step=start) 自检配置，若确认无误，可检查仓库内是否有已经发布的文章
+
 注意：Github 仓库一定为您 Hexo **自动化部署**所在的仓库
 ## Vercel 用量问题
 Vercel 的无服务器函数用量对于 Qexo 来说是充裕的，但这依然抵挡不住有心之人的攻击行为，所以要保护好自己后台地址，不过好在 Vercel 不会随意扣费，所以在资源用完之后并不会产生费用，若依然不放心可以考虑部署在自己的服务器上 [#服务器部署#](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 ## 在线更新失败了
-若在线更新失败，可检查 token 是否可用以及当前是否有新的 commit。 Qexo 的在线更新仍是实验性的，若确保没有问题可发 [issue](https://github.com/am-abudu/Qexo/issues) 寻求帮助
+检查高级设置中的 VERCEL_TOKEN 和 PROJECT_ID 是否正确为 Qexo 的部署项目
 ## 其他问题
 如果还有问题，可以发 [issue](https://github.com/am-abudu/Qexo/issues) 或加入 [HexoPlusPlus交流群](https://jq.qq.com/?_wv=1027&k=rAcnhzqK) 询问
