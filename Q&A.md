@@ -18,6 +18,16 @@ Qexo 每个 Release 都经过 Dev 分支的测试，一般情况下不会出现�
 请检查你是否曾使用过0.01或0.1版本，这两个版本有严重问题，请重新创建数据库并部署
 ## 如何创建子目录下的文章
 在文章名一栏填写 dir/filename 例如您希望创建 source/_posts/about/me.md 则需要输入 about/me
+## KeyError: 'XXX'
+表示并没有获取到 "XXX" 这个环境变量，请根据表格添加后 Redeploy
+| 名称 | 意义 | 示例 |
+| --- | --- | --- |
+| DOMAINS | 你所允许通信的安全域名 注意双引号而且是英文半角 | [".vercel.app", "127.0.0.1", ".yoursite.com"] |
+| MONGODB_HOST | MongoDB 数据库连接地址 | mongodb+srv://cluster0.xxxx.mongodb.net |
+| MONGODB_PORT | MongoDB 数据库通信端口 默认应填写 27017 | 27017 |
+| MONGODB_USER | MongoDB 数据库用户名 | abudu |
+| MONGODB_DB | MongoDB 数据库名 | Cluster0 |
+| MONGODB_PASS | MongoDB 数据库密码 | JWo0xxxxxxxx |
 ## Vercel 用量问题
 Vercel 的无服务器函数用量对于 Qexo 来说是充裕的，但这依然抵挡不住有心之人的攻击行为，所以要保护好自己后台地址，不过好在 Vercel 不会随意扣费，所以在资源用完之后并不会产生费用，若依然不放心可以考虑部署在自己的服务器上 [#服务器部署#](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 ## 在线更新失败了
