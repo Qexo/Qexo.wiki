@@ -30,10 +30,10 @@ password
 | {time} | 时间戳 | 1640186955.4339228 |
 | {extName} | 文件后缀名 | png |
 ```
-Qexo/{year}/{month}/{time}.{extName}
+/Qexo/{year}/{month}/{time}.{extName}
 ```
 ### 自定义域名
-返回文件链接的 URL 最终返回的链接为 自定义域名/保存路径
+返回文件链接的 URL 最终返回的链接为 自定义域名+保存路径
 ```
 https://file.example.com/file/CDN
 ```
