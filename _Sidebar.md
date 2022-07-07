@@ -2,7 +2,7 @@
 * [主页](https://github.com/am-abudu/Qexo/wiki)
 ## 快速上手
 * [Vercel 部署](https://github.com/am-abudu/Qexo/wiki/Vercel-%E9%83%A8%E7%BD%B2)
-* [服务器部署](https://github.com/am-abudu/Qexo/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
+* [本地部署](https://github.com/Qexo/Qexo/wiki/%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2)
 * [版本更新](https://github.com/am-abudu/Qexo/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0)
 * [友链管理](https://github.com/am-abudu/Qexo/wiki/%E5%8F%8B%E9%93%BE%E7%AE%A1%E7%90%86)
 * [访客统计](https://github.com/Qexo/Qexo/wiki/%E8%AE%BF%E5%AE%A2%E7%BB%9F%E8%AE%A1)
