@@ -33,7 +33,7 @@ password
 /Qexo/{year}/{month}/{time}.{extName}
 ```
 ### 自定义域名
-返回文件链接的 URL 最终返回的链接为 自定义域名+保存路径
+返回文件链接的 URL 最终返回的链接，支持关键词同上
 ```
-https://file.example.com/file/CDN
+https://file.example.com/file/CDN/Qexo/{year}/{month}/{time}.{extName}
 ```
