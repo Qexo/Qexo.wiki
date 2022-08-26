@@ -22,3 +22,4 @@ Tips: 第三个参数为每页的说说数量，可结合实际进行修改
 ## (可选)个性化
 1. 下载 [CSS文件](https://cdn.jsdelivr.net/npm/qexo-static@1.5.0/hexo/talks.css)
 2. 编辑样式并引入博客 :)
+3. 如果你需要使用代码高亮请自行引入
