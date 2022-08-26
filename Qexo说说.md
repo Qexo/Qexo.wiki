@@ -10,7 +10,7 @@
 hexo new page talks
 ```
 2. 打开 **source/talks/index.md** 修改页面配置
-3. 在页面内引入 Qexo-Talks 将其中的 **${SITE}** 改为你的 Qexo 链接 例如 **https://admin.mysite.com**
+3. 在页面内引入 Qexo-Talks 将其中的 **${SITE}** 改为你的 Qexo 链接 例如 https://admin.mysite.com
 ```html
 <script src="https://cdn.jsdelivr.net/npm/qexo-static@1.5.0/hexo/talks.min.js"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/qexo-static@1.5.0/hexo/talks.min.css">
