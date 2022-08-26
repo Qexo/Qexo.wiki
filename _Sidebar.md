@@ -6,6 +6,7 @@
 * [版本更新](https://github.com/am-abudu/Qexo/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0)
 * [友链管理](https://github.com/am-abudu/Qexo/wiki/%E5%8F%8B%E9%93%BE%E7%AE%A1%E7%90%86)
 * [访客统计](https://github.com/Qexo/Qexo/wiki/%E8%AE%BF%E5%AE%A2%E7%BB%9F%E8%AE%A1)
+* [Qexo说说](https://github.com/Qexo/Qexo/wiki/Qexo%E8%AF%B4%E8%AF%B4)
 * [自定字段](https://github.com/am-abudu/Qexo/wiki/%E8%87%AA%E5%AE%9A%E5%AD%97%E6%AE%B5)
 * [常见问题](https://github.com/am-abudu/Qexo/wiki/Q&A)
 ## 配置
