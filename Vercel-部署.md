@@ -8,7 +8,7 @@
 重新进入项目，在项目设置界面添加环境变量 Environment Variables
 | 名称 | 意义 | 示例 |
 | --- | --- | --- |
-| (可选)DOMAINS | 你所允许通信的安全域名 注意双引号而且是英文半角 默认全部通过 | [".vercel.app", "127.0.0.1", ".yoursite.com"] |
+| (可选)DOMAINS | 通信安全域名 注意英文半角双引号 默认全部通过 | [".vercel.app", "127.0.0.1", ".yoursite.com"] |
 | MONGODB_HOST | MongoDB 数据库连接地址 | mongodb+srv://cluster0.xxxx.mongodb.net |
 | MONGODB_PORT | MongoDB 数据库通信端口 默认应填写 27017 | 27017 |
 | MONGODB_USER | MongoDB 数据库用户名 | abudu |
