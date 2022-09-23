@@ -13,9 +13,11 @@ Qexo 每个 Release 都经过 Dev 分支的测试，一般情况下不会出现�
 2. 清除浏览器缓存
 3. 在高级设置中点击“修复”按钮
 4. 若无法登录请使用API: yoursite.com/pub/fix?token={$APIKEY}
-5. 保留数据库配置的环境变量并重新 Fork 仓库部署
-6. 重新部署整个程序
-7. 尝试 Dev 分支
+5. 尝试登录并打开 /settings.html 检查配置 (特别是服务商配置)
+6. 尝试登录并打开 /advanced.html 检查配置
+7. 保留数据库配置的环境变量并重新 Fork 仓库部署
+8. 重新部署整个程序
+9. 尝试 Dev 分支
 ## AssertionError("xxx object ... its id attribute is set to None.")
 请检查你是否曾使用过0.01或0.1版本，这两个版本有严重问题，请重新创建数据库并部署
 ## 如何创建子目录下的文章
