@@ -18,6 +18,7 @@ hexo new page talks
 <script>showQexoTalks("qexot", "${SITE}", 5)</script>
 ```
 Tips: 第三个参数为每页的说说数量，可结合实际进行修改
+
 4. 将博客推送至你的 Github 仓库
 ## (可选)个性化
 1. 下载 [CSS文件](https://cdn.jsdelivr.net/npm/qexo-static@1.5.0/hexo/talks.css)
