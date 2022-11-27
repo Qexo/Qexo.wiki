@@ -6,11 +6,11 @@
 * [版本更新](https://github.com/am-abudu/Qexo/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0)
 * [友链管理](https://github.com/am-abudu/Qexo/wiki/%E5%8F%8B%E9%93%BE%E7%AE%A1%E7%90%86)
 * [访客统计](https://github.com/Qexo/Qexo/wiki/%E8%AE%BF%E5%AE%A2%E7%BB%9F%E8%AE%A1)
-* [Qexo说说](https://github.com/Qexo/Qexo/wiki/Qexo%E8%AF%B4%E8%AF%B4)
+* [Qexo 说说](https://github.com/Qexo/Qexo/wiki/Qexo%E8%AF%B4%E8%AF%B4)
 * [自定字段](https://github.com/am-abudu/Qexo/wiki/%E8%87%AA%E5%AE%9A%E5%AD%97%E6%AE%B5)
 * [常见问题](https://github.com/am-abudu/Qexo/wiki/Q&A)
 ## 配置
-* [Github 配置](https://github.com/am-abudu/Qexo/wiki/Github-%E9%85%8D%E7%BD%AE)
+* [Hexo 服务商配置](https://github.com/Qexo/Qexo/wiki/Hexo-%E9%85%8D%E7%BD%AE)
 * [自定义图床配置](https://github.com/am-abudu/Qexo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [S3 图床配置](https://github.com/am-abudu/Qexo/wiki/S3-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [FTP 图床配置](https://github.com/am-abudu/Qexo/wiki/FTP-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
