@@ -10,7 +10,7 @@ username/repo
 master
 ```
 ### Github/Gitlab 密钥
-于 [Github 设置](https://github.com/settings/tokens) 生成的 Token 
+于 [Github 设置](https://github.com/settings/tokens) / [Gitlab 设置](https://gitlab.com/-/profile/personal_access_tokens) 生成的 Token 
 需要 Repo 下的至少读取和写入权限 *不建议给出所有权限*
 ```
 wrq_P8sYPlYA9fjMlOPEYSKA84xxxxxxxxxxxxxx
