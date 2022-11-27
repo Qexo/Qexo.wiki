@@ -11,9 +11,7 @@
 * [常见问题](https://github.com/am-abudu/Qexo/wiki/Q&A)
 ## 配置
 * [Hexo 服务商配置](https://github.com/Qexo/Qexo/wiki/Hexo-%E9%85%8D%E7%BD%AE)
-* [自定义图床配置](https://github.com/am-abudu/Qexo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
-* [S3 图床配置](https://github.com/am-abudu/Qexo/wiki/S3-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
-* [FTP 图床配置](https://github.com/am-abudu/Qexo/wiki/FTP-%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
+* [图床配置](https://github.com/Qexo/Qexo/wiki/%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)
 * [Vercel 更新配置](https://github.com/am-abudu/Qexo/wiki/Vercel-%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
 * [统计配置](https://github.com/Qexo/Qexo/wiki/%E7%BB%9F%E8%AE%A1%E9%85%8D%E7%BD%AE)
 * [消息配置](https://github.com/am-abudu/Qexo/wiki/%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE)
