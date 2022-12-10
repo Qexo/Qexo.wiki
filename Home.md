@@ -1,1 +1,1 @@
-新版 Wiki 位于 [此处](https://www.oplog.cn/qexo) 
+新版 Wiki 位于 [此处](http://www.oplog.cn/qexo) 
